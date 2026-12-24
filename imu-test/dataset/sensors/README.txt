@@ -1,0 +1,1 @@
+Place phyphox exports here, e.g. trial_01_accelerometer.csv and trial_01_gyroscope.csv. Keep the original exported files unchanged. The initial script does not parse them yet; provide one sample export so the column names, units, and timestamps can be handled correctly.
